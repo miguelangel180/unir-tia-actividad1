@@ -1,0 +1,9 @@
+﻿hiperparametro,valor,modelo
+criterion,entropy,Árbol de decisión
+max_depth,12,Árbol de decisión
+min_samples_leaf,1,Árbol de decisión
+class_weight,balanced,Random Forest
+max_depth,10,Random Forest
+max_features,None,Random Forest
+min_samples_leaf,1,Random Forest
+n_estimators,300,Random Forest
