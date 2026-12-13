@@ -38,4 +38,4 @@ En VS Code abre `MUAVDM_TIA_Actividad1_car.ipynb`, elige el kernel **.venv** (ar
 
 ## Fuente de los datos
 
-Bohanec, M. y Rajkovič, V. (1988). *Car Evaluation Data Set*. UCI Machine Learning Repository.
+Bohanec, M. (1988). *Car Evaluation* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5JP48
